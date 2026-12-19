@@ -2,7 +2,7 @@
 
 Charlie Tran · Python (NumPy, SciPy, statsmodels, NetworkX)
 
-[Report (PDF)](report/report.pdf?raw=true) · [Notebooks](notebooks/) · [Methods source](src/)
+[Report (PDF)](report/report.pdf) · [Notebooks](notebooks/) · [Methods source](src/)
 
 ---
 
